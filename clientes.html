@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Clientes</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <nav>
+    <a href="index.html">Inicio</a>
+    <a href="clientes.html">Clientes</a>
+    <a href="productos.html">Productos</a>
+    <a href="ventas.html">Ventas</a>
+</nav>
+
+<h2>Clientes</h2>
+
+<input type="text" id="nombre" placeholder="Nombre">
+<button onclick="agregar()">Agregar</button>
+
+<ul id="lista"></ul>
+
+<script>
+function agregar() {
+    let nombre = document.getElementById("nombre").value;
+    let li = document.createElement("li");
+    li.textContent = nombre;
+    document.getElementById("lista").appendChild(li);
+}
+</script>
+
+</body>
+</html>

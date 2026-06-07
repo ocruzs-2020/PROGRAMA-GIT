@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ventas</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <nav>
+    <a href="index.html">Inicio</a>
+    <a href="clientes.html">Clientes</a>
+    <a href="productos.html">Productos</a>
+    <a href="ventas.html">Ventas</a>
+</nav>
+
+<h2>Ventas</h2>
+
+<input type="text" id="producto" placeholder="Producto">
+<input type="number" id="cantidad" placeholder="Cantidad">
+<button onclick="registrar()">Registrar venta</button>
+
+<ul id="listaVentas"></ul>
+
+<script>
+function registrar() {
+    let producto = document.getElementById("producto").value;
+    let cantidad = document.getElementById("cantidad").value;
+
+    let li = document.createElement("li");
+    li.textContent = producto + " - " + cantidad;
+
+    document.getElementById("listaVentas").appendChild(li);
+}
+</script>
+
+<p>Aquí se registran las ventas realizadas.</p>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Productos</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <nav>
+    <a href="index.html">Inicio</a>
+    <a href="clientes.html">Clientes</a>
+    <a href="productos.html">Productos</a>
+    <a href="ventas.html">Ventas</a>
+</nav>
+
+<h2>Productos</h2>
+
+<input type="text" id="prod" placeholder="Producto">
+<button onclick="agregarProd()">Agregar</button>
+
+<ul id="listaProd"></ul>
+
+<script>
+function agregarProd() {
+    let p = document.getElementById("prod").value;
+    let li = document.createElement("li");
+    li.textContent = p;
+    document.getElementById("listaProd").appendChild(li);
+}
+</script>
+
+<p>Aquí se gestionan los productos de la tienda.</p>
+
+</body>
+</html>
