@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Editar Venta</title>
+</head>
+<body>
+
+<h1>Editar Venta</h1>
+
+<form action="/actualizar_venta/{{ venta.id_venta }}" method="POST">
+
+    <input type="date" name="fecha" value="{{ venta.fecha }}" required>
+    <br><br>
+
+    <input type="number" name="id_cliente" value="{{ venta.id_cliente }}" required>
+    <br><br>
+
+    <button type="submit">Actualizar</button>
+
+</form>
+
+<br>
+<a href="/ventas">Volver</a>
+
+</body>
+</html>

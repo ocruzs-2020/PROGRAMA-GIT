@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Editar Proveedor</title>
+</head>
+<body>
+
+<h1>Editar Proveedor</h1>
+
+<form action="/actualizar_proveedor/{{ proveedor.id_proveedor }}" method="POST">
+
+    <input type="text" name="nombre" value="{{ proveedor.nombre }}" required>
+    <br><br>
+
+    <input type="text" name="telefono" value="{{ proveedor.telefono }}" required>
+    <br><br>
+
+    <button type="submit">Actualizar</button>
+
+</form>
+
+<br>
+<a href="/proveedores">Volver</a>
+
+</body>
+</html>

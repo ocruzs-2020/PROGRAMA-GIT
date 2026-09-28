@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Proveedores</title>
+</head>
+<body>
+
+<h1>Proveedores</h1>
+
+<form action="/agregar_proveedor" method="POST">
+    <input type="text" name="nombre" placeholder="Nombre" required>
+    <input type="text" name="telefono" placeholder="Telefono" required>
+    <button type="submit">Agregar</button>
+</form>
+
+<hr>
+
+<ul>
+    {% for p in proveedores %}
+        <li>{{ p.nombre }} - {{ p.telefono }}</li>
+    {% endfor %}
+</ul>
+
+<br>
+<a href="/">Volver</a>
+
+</body>
+</html>
+<ul>
+    {% for p in proveedores %}
+        <li>
+            {{ p.nombre }} - {{ p.telefono }}
+
+            <a href="/editar_proveedor/{{ p.id_proveedor }}">Editar</a>
+            <a href="/eliminar_proveedor/{{ p.id_proveedor }}">Eliminar</a>
+        </li>
+    {% endfor %}
+</ul>

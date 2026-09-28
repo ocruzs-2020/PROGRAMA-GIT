@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ventas</title>
+</head>
+<body>
+
+<h1>Ventas</h1>
+
+<!-- FORMULARIO -->
+<form action="/agregar_venta" method="POST">
+
+    <label>Fecha:</label>
+    <input type="date" name="fecha" required>
+
+    <br><br>
+
+    <label>Cliente:</label>
+    <select name="id_cliente" required>
+        <option value="">Seleccione cliente</option>
+
+        {% for c in clientes %}
+            <option value="{{ c.id_cliente }}">
+                {{ c.nombre }}
+            </option>
+        {% endfor %}
+
+    </select>
+
+    <br><br>
+
+    <button type="submit">Crear venta</button>
+</form>
+
+<hr>
+
+<!-- LISTA DE VENTAS -->
+<h2>Lista de ventas</h2>
+
+<ul>
+    {% for v in ventas %}
+        <li>
+            Venta #{{ v.id_venta }} -
+            {{ v.fecha }} -
+            {{ v.cliente }}
+        </li>
+    {% endfor %}
+</ul>
+
+<br>
+<a href="/">Volver</a>
+
+</body>
+</html>
